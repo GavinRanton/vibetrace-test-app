@@ -1,0 +1,13 @@
+{
+  "name": "vibetrace-test-app",
+  "version": "1.0.0",
+  "description": "Demo app for VibeTrace security scanning",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "express": "4.17.1",
+    "lodash": "4.17.15",
+    "jsonwebtoken": "8.5.1",
+    "sqlite3": "5.0.2"
+  }
+}
